@@ -14,11 +14,11 @@ x install grails-core
 
 ## Code insight
 
-Total: **888,120** lines of code across **11503** files in the top 5 languages.
+Total: **888,386** lines of code across **11504** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Groovy | 579,778 | 217,477 | 137,645 | 7753 |
+| Groovy | 580,044 | 217,530 | 137,701 | 7754 |
 | Java | 184,091 | 89,419 | 36,254 | 2125 |
 | AsciiDoc | 66,561 | 22,347 | 29,081 | 1188 |
 | Css | 31,720 | 4,514 | 6,689 | 179 |
@@ -33,27 +33,27 @@ Total: **888,120** lines of code across **11503** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v8.0.0` (2026-10-04)
-- **Last commit**: 2026-11-28
+- **Last commit**: 2026-11-30
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 2,941 · **Forks**: 977 · **Open issues**: 12,205 · **Contributors**: 599
+- **Stars**: 2,941 · **Forks**: 977 · **Open issues**: 12,209 · **Contributors**: 599
 
 ## Totals (cumulative)
 
-- **Releases**: 291 · **Merged PRs**: 3348 · **Open PRs**: 154 · **Closed issues**: 11372 · **Open issues**: 833 · **Commits**: 69081
+- **Releases**: 291 · **Merged PRs**: 3350 · **Open PRs**: 155 · **Closed issues**: 11373 · **Open issues**: 836 · **Commits**: 69127
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 152 | 109 | 11 | 126 | 377 |
-| last60d | 2026-09-30 | 1 | 351 | 141 | 60 | 145 | 984 |
-| 90d | 2026-08-31 | 6 | 469 | 141 | 78 | 149 | 1882 |
-| last180d | 2026-06-02 | 25 | 777 | 152 | 123 | 167 | 4556 |
-| 360d | 2025-12-04 | 36 | 1054 | 153 | 184 | 186 | 7758 |
-| last720d | 2024-12-09 | 48 | 1487 | 154 | 453 | 235 | 13331 |
+| 30d | 2026-10-31 | 0 | 152 | 110 | 10 | 119 | 423 |
+| last60d | 2026-10-01 | 1 | 344 | 142 | 58 | 147 | 1030 |
+| 90d | 2026-09-01 | 6 | 465 | 142 | 77 | 151 | 1928 |
+| last180d | 2026-06-03 | 25 | 779 | 153 | 124 | 170 | 4602 |
+| 360d | 2025-12-05 | 36 | 1055 | 154 | 185 | 189 | 7804 |
+| last720d | 2024-12-10 | 48 | 1487 | 155 | 453 | 238 | 13350 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for grails-core lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:49:35Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T10:01:58Z._
