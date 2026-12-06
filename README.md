@@ -38,22 +38,22 @@ Total: **901,870** lines of code across **11557** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,940 · **Forks**: 976 · **Open issues**: 12,270 · **Contributors**: 599
+- **Stars**: 2,940 · **Forks**: 976 · **Open issues**: 12,276 · **Contributors**: 599
 
 ## Totals (cumulative)
 
-- **Releases**: 291 · **Merged PRs**: 3405 · **Open PRs**: 141 · **Closed issues**: 11382 · **Open issues**: 888 · **Commits**: 69392
+- **Releases**: 291 · **Merged PRs**: 3407 · **Open PRs**: 139 · **Closed issues**: 11382 · **Open issues**: 894 · **Commits**: 69392
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 178 | 87 | 9 | 168 | 678 |
-| last60d | 2026-10-06 | 0 | 331 | 126 | 56 | 201 | 1296 |
-| 90d | 2026-09-06 | 6 | 501 | 128 | 81 | 206 | 2194 |
-| last180d | 2026-06-08 | 25 | 828 | 139 | 129 | 225 | 4868 |
-| 360d | 2025-12-10 | 36 | 1108 | 140 | 190 | 242 | 8070 |
-| last720d | 2024-12-15 | 48 | 1536 | 141 | 455 | 292 | 13300 |
+| 30d | 2026-11-06 | 0 | 177 | 85 | 8 | 171 | 592 |
+| last60d | 2026-10-07 | 0 | 326 | 124 | 55 | 207 | 1206 |
+| 90d | 2026-09-07 | 6 | 501 | 126 | 81 | 212 | 2052 |
+| last180d | 2026-06-09 | 25 | 830 | 137 | 129 | 231 | 4742 |
+| 360d | 2025-12-11 | 36 | 1110 | 138 | 190 | 248 | 8039 |
+| last720d | 2024-12-16 | 48 | 1538 | 139 | 455 | 298 | 13297 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for grails-core lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T09:03:49Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:13:35Z._
