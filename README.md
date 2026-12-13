@@ -32,28 +32,28 @@ Total: **938,707** lines of code across **11706** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v8.1.0` (2026-10-04)
-- **Last commit**: 2026-12-12
+- **Latest**: `v9.0.0-M1` (2026-10-04)
+- **Last commit**: 2026-12-13
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 2,939 · **Forks**: 975 · **Open issues**: 12,318 · **Contributors**: 599
+- **Stars**: 2,939 · **Forks**: 974 · **Open issues**: 12,324 · **Contributors**: 599
 
 ## Totals (cumulative)
 
-- **Releases**: 297 · **Merged PRs**: 3464 · **Open PRs**: 149 · **Closed issues**: 11395 · **Open issues**: 923 · **Commits**: 69795
+- **Releases**: 296 · **Merged PRs**: 3466 · **Open PRs**: 150 · **Closed issues**: 11395 · **Open issues**: 929 · **Commits**: 69799
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 6 | 201 | 81 | 15 | 177 | 996 |
-| last60d | 2026-10-13 | 6 | 354 | 129 | 53 | 234 | 1610 |
-| 90d | 2026-09-13 | 12 | 547 | 136 | 89 | 243 | 2456 |
-| last180d | 2026-06-15 | 31 | 879 | 147 | 135 | 262 | 5146 |
-| 360d | 2025-12-17 | 42 | 1159 | 148 | 195 | 278 | 8443 |
-| last720d | 2024-12-22 | 54 | 1587 | 149 | 459 | 329 | 13455 |
+| 30d | 2026-11-13 | 5 | 195 | 75 | 15 | 180 | 862 |
+| last60d | 2026-10-14 | 5 | 352 | 129 | 53 | 240 | 1477 |
+| 90d | 2026-09-14 | 11 | 546 | 137 | 89 | 249 | 2352 |
+| last180d | 2026-06-16 | 30 | 881 | 148 | 134 | 268 | 4948 |
+| 360d | 2025-12-18 | 41 | 1161 | 149 | 195 | 284 | 8436 |
+| last720d | 2024-12-23 | 53 | 1586 | 150 | 458 | 335 | 13400 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for grails-core lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:58:22Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T14:03:12Z._
