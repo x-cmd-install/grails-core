@@ -14,15 +14,15 @@ x install grails-core
 
 ## Code insight
 
-Total: **940,587** lines of code across **11713** files in the top 5 languages.
+Total: **941,860** lines of code across **11715** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Groovy | 627,184 | 225,048 | 145,382 | 7952 |
-| Java | 188,455 | 91,436 | 36,660 | 2135 |
-| AsciiDoc | 67,241 | 22,347 | 29,316 | 1188 |
+| Groovy | 628,517 | 225,346 | 145,639 | 7959 |
+| Java | 188,471 | 91,468 | 36,660 | 2135 |
+| AsciiDoc | 67,167 | 22,257 | 29,333 | 1183 |
 | Css | 31,720 | 4,514 | 6,689 | 179 |
-| Yaml | 9,259 | 2,528 | 323 | 259 |
+| Yaml | 9,257 | 2,528 | 323 | 259 |
 
 ## Source
 
@@ -32,46 +32,46 @@ Total: **940,587** lines of code across **11713** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v8.1.0` (2026-12-09)
-- **Last commit**: 2026-12-16
+- **Latest**: `v8.0.2` (2026-12-13)
+- **Last commit**: 2026-12-17
 - **Assets in release**: 13
 
 ## Popularity
 
-- **Stars**: 2,938 · **Forks**: 975 · **Open issues**: 12,378 · **Contributors**: 599
+- **Stars**: 2,938 · **Forks**: 975 · **Open issues**: 12,401 · **Contributors**: 599
 
 ## Totals (cumulative)
 
-- **Releases**: 297 · **Merged PRs**: 3484 · **Open PRs**: 154 · **Closed issues**: 11397 · **Open issues**: 981 · **Commits**: 69843
+- **Releases**: 299 · **Merged PRs**: 3497 · **Open PRs**: 144 · **Closed issues**: 11517 · **Open issues**: 884 · **Commits**: 69884
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 6 | 201 | 75 | 15 | 223 | 907 |
-| last60d | 2026-10-17 | 6 | 359 | 135 | 53 | 291 | 1523 |
-| 90d | 2026-09-17 | 12 | 561 | 143 | 88 | 300 | 2398 |
-| last180d | 2026-06-19 | 29 | 890 | 152 | 136 | 320 | 4994 |
-| 360d | 2025-12-21 | 42 | 1179 | 153 | 197 | 336 | 8482 |
-| last720d | 2024-12-26 | 53 | 1603 | 154 | 459 | 387 | 13345 |
+| 30d | 2026-11-18 | 8 | 192 | 64 | 39 | 218 | 945 |
+| last60d | 2026-10-19 | 8 | 370 | 125 | 85 | 282 | 1563 |
+| 90d | 2026-09-19 | 14 | 572 | 133 | 123 | 290 | 2439 |
+| last180d | 2026-06-21 | 31 | 903 | 142 | 173 | 309 | 5035 |
+| 360d | 2025-12-23 | 44 | 1190 | 143 | 236 | 322 | 8523 |
+| last720d | 2024-12-28 | 55 | 1615 | 144 | 502 | 369 | 13370 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [apache-grails-8.0.1-bin.zip](https://github.com/apache/grails-core/releases/download/v8.0.1/apache-grails-8.0.1-bin.zip) | 51.5 MiB | `other` |
-| [apache-grails-8.0.1-bin.zip.asc](https://github.com/apache/grails-core/releases/download/v8.0.1/apache-grails-8.0.1-bin.zip.asc) | 833 B | `other` |
-| [apache-grails-8.0.1-bin.zip.sha512](https://github.com/apache/grails-core/releases/download/v8.0.1/apache-grails-8.0.1-bin.zip.sha512) | 158 B | `other` |
-| [apache-grails-8.0.1-docs.zip](https://github.com/apache/grails-core/releases/download/v8.0.1/apache-grails-8.0.1-docs.zip) | 53.7 MiB | `other` |
-| [apache-grails-8.0.1-docs.zip.asc](https://github.com/apache/grails-core/releases/download/v8.0.1/apache-grails-8.0.1-docs.zip.asc) | 833 B | `other` |
-| [apache-grails-8.0.1-docs.zip.sha512](https://github.com/apache/grails-core/releases/download/v8.0.1/apache-grails-8.0.1-docs.zip.sha512) | 159 B | `other` |
-| [apache-grails-8.0.1-src.zip](https://github.com/apache/grails-core/releases/download/v8.0.1/apache-grails-8.0.1-src.zip) | 40.6 MiB | `other` |
-| [apache-grails-8.0.1-src.zip.asc](https://github.com/apache/grails-core/releases/download/v8.0.1/apache-grails-8.0.1-src.zip.asc) | 833 B | `other` |
-| [apache-grails-8.0.1-src.zip.sha512](https://github.com/apache/grails-core/releases/download/v8.0.1/apache-grails-8.0.1-src.zip.sha512) | 158 B | `other` |
-| [apache-grails-wrapper-8.0.1-bin.zip](https://github.com/apache/grails-core/releases/download/v8.0.1/apache-grails-wrapper-8.0.1-bin.zip) | 43.2 KiB | `other` |
-| [apache-grails-wrapper-8.0.1-bin.zip.asc](https://github.com/apache/grails-core/releases/download/v8.0.1/apache-grails-wrapper-8.0.1-bin.zip.asc) | 833 B | `other` |
-| [apache-grails-wrapper-8.0.1-bin.zip.sha512](https://github.com/apache/grails-core/releases/download/v8.0.1/apache-grails-wrapper-8.0.1-bin.zip.sha512) | 166 B | `other` |
-| [DIST_SVN_REVISION.txt](https://github.com/apache/grails-core/releases/download/v8.0.1/DIST_SVN_REVISION.txt) | 473 B | `other` |
+| [apache-grails-8.1.0-bin.zip](https://github.com/apache/grails-core/releases/download/v8.1.0/apache-grails-8.1.0-bin.zip) | 41.0 MiB | `other` |
+| [apache-grails-8.1.0-bin.zip.asc](https://github.com/apache/grails-core/releases/download/v8.1.0/apache-grails-8.1.0-bin.zip.asc) | 833 B | `other` |
+| [apache-grails-8.1.0-bin.zip.sha512](https://github.com/apache/grails-core/releases/download/v8.1.0/apache-grails-8.1.0-bin.zip.sha512) | 158 B | `other` |
+| [apache-grails-8.1.0-docs.zip](https://github.com/apache/grails-core/releases/download/v8.1.0/apache-grails-8.1.0-docs.zip) | 54.5 MiB | `other` |
+| [apache-grails-8.1.0-docs.zip.asc](https://github.com/apache/grails-core/releases/download/v8.1.0/apache-grails-8.1.0-docs.zip.asc) | 833 B | `other` |
+| [apache-grails-8.1.0-docs.zip.sha512](https://github.com/apache/grails-core/releases/download/v8.1.0/apache-grails-8.1.0-docs.zip.sha512) | 159 B | `other` |
+| [apache-grails-8.1.0-src.zip](https://github.com/apache/grails-core/releases/download/v8.1.0/apache-grails-8.1.0-src.zip) | 40.3 MiB | `other` |
+| [apache-grails-8.1.0-src.zip.asc](https://github.com/apache/grails-core/releases/download/v8.1.0/apache-grails-8.1.0-src.zip.asc) | 833 B | `other` |
+| [apache-grails-8.1.0-src.zip.sha512](https://github.com/apache/grails-core/releases/download/v8.1.0/apache-grails-8.1.0-src.zip.sha512) | 158 B | `other` |
+| [apache-grails-wrapper-8.1.0-bin.zip](https://github.com/apache/grails-core/releases/download/v8.1.0/apache-grails-wrapper-8.1.0-bin.zip) | 43.5 KiB | `other` |
+| [apache-grails-wrapper-8.1.0-bin.zip.asc](https://github.com/apache/grails-core/releases/download/v8.1.0/apache-grails-wrapper-8.1.0-bin.zip.asc) | 833 B | `other` |
+| [apache-grails-wrapper-8.1.0-bin.zip.sha512](https://github.com/apache/grails-core/releases/download/v8.1.0/apache-grails-wrapper-8.1.0-bin.zip.sha512) | 166 B | `other` |
+| [DIST_SVN_REVISION.txt](https://github.com/apache/grails-core/releases/download/v8.1.0/DIST_SVN_REVISION.txt) | 473 B | `other` |
 
 ## Improve this data
 
@@ -82,4 +82,4 @@ Install metadata for grails-core lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T16:06:47Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:55:13Z._
