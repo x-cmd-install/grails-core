@@ -33,27 +33,27 @@ Total: **939,751** lines of code across **11703** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v8.0.2` (2026-12-13)
-- **Last commit**: 2026-12-19
+- **Last commit**: 2026-12-21
 - **Assets in release**: 13
 
 ## Popularity
 
-- **Stars**: 2,939 · **Forks**: 977 · **Open issues**: 12,415 · **Contributors**: 600
+- **Stars**: 2,939 · **Forks**: 977 · **Open issues**: 12,420 · **Contributors**: 600
 
 ## Totals (cumulative)
 
-- **Releases**: 299 · **Merged PRs**: 3519 · **Open PRs**: 133 · **Closed issues**: 11519 · **Open issues**: 896 · **Commits**: 69978
+- **Releases**: 299 · **Merged PRs**: 3524 · **Open PRs**: 129 · **Closed issues**: 11519 · **Open issues**: 901 · **Commits**: 69980
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 8 | 176 | 43 | 39 | 226 | 791 |
-| last60d | 2026-10-21 | 8 | 373 | 104 | 75 | 292 | 1435 |
-| 90d | 2026-09-21 | 14 | 584 | 122 | 123 | 303 | 2267 |
-| last180d | 2026-06-23 | 31 | 921 | 131 | 173 | 322 | 4918 |
-| 360d | 2025-12-25 | 44 | 1212 | 132 | 237 | 335 | 8613 |
-| last720d | 2024-12-30 | 55 | 1636 | 133 | 502 | 382 | 13446 |
+| 30d | 2026-11-21 | 8 | 180 | 38 | 39 | 223 | 793 |
+| last60d | 2026-10-22 | 8 | 363 | 98 | 75 | 296 | 1437 |
+| 90d | 2026-09-22 | 12 | 581 | 118 | 123 | 308 | 2269 |
+| last180d | 2026-06-24 | 31 | 921 | 127 | 171 | 326 | 4920 |
+| 360d | 2025-12-26 | 44 | 1217 | 128 | 237 | 340 | 8615 |
+| last720d | 2024-12-31 | 55 | 1640 | 129 | 500 | 387 | 13441 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for grails-core lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:43:44Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:18:46Z._
