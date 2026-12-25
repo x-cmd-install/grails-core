@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 43024368,
       "digest": "sha256:c03876d10f9795343754d6fdd6998bb773d9681db0ea3c88ee95fd588306050b",
-      "download_count": 190,
+      "download_count": 221,
       "created_at": "2026-12-17T16:59:04Z",
       "updated_at": "2026-12-17T16:59:07Z",
       "browser_download_url": "https://github.com/apache/grails-core/releases/download/v8.1.1/apache-grails-8.1.1-bin.zip"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 158,
       "digest": "sha256:c57e7d44e92aa920516837352cb32b1b6363684af95bf4500c628138d26ad3d8",
-      "download_count": 20,
+      "download_count": 21,
       "created_at": "2026-12-17T16:59:04Z",
       "updated_at": "2026-12-17T16:59:05Z",
       "browser_download_url": "https://github.com/apache/grails-core/releases/download/v8.1.1/apache-grails-8.1.1-bin.zip.sha512"
